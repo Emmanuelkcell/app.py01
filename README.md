@@ -10,10 +10,12 @@ Il ne passe aucun ordre réel et n'a besoin ni de compte, ni de clé, ni de mot 
 1. **Installe Python.** Ouvre <https://www.python.org/downloads/>, télécharge l'installateur pour Windows et lance-le.
 2. **Télécharge le bot.** Sur la page GitHub du projet, clique sur le bouton vert **Code**, puis **Download ZIP**.
 3. **Décompresse le ZIP.** Clic droit sur le fichier, puis **Extraire tout**.
-4. **Ouvre un terminal dans le dossier.** Ouvre le dossier qui contient `bot.py`, clique dans la barre d'adresse en haut, écris `cmd` et appuie sur Entrée.
-5. **Vérifie Python.** Écris `python --version` et appuie sur Entrée. Un numéro de version doit s'afficher. Sinon, essaie `py --version`, et utilise `py` à la place de `python` dans la suite.
+4. **Prépare VS Code.** Ouvre les extensions (`Ctrl+Maj+X`), cherche **Python** et installe celle de **Microsoft**.
+5. **Ouvre le bot dans VS Code.** Menu **Fichier > Ouvrir le dossier**, puis choisis le dossier qui contient `bot.py`. Si VS Code demande si tu fais confiance aux auteurs, réponds oui.
+6. **Ouvre le terminal.** Menu **Terminal > Nouveau terminal**.
+7. **Vérifie Python.** Écris `python --version` et appuie sur Entrée. Un numéro de version doit s'afficher. Sinon, essaie `py --version`, et utilise `py` à la place de `python` dans la suite.
 
-Il n'y a rien d'autre à installer.
+**Il n'y a aucune bibliothèque à télécharger**, donc pas de commande `pip install` : tout ce que le bot utilise est déjà dans Python.
 
 ## Utiliser le bot
 
@@ -48,7 +50,7 @@ Cette stratégie est simple, mais elle perd souvent quand le prix monte et desce
 
 ## Changer les réglages
 
-Ouvre `config.py` avec le Bloc-notes. Tu peux changer le marché, les moyennes, le capital fictif et les frais.
+Ouvre `config.py` dans VS Code et enregistre avec `Ctrl+S`. Tu peux changer le marché, les moyennes, le capital fictif et les frais.
 
 ## Limites de la simulation
 
