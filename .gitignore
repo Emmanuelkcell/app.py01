@@ -1,0 +1,4 @@
+__pycache__/
+*.tmp
+etat_*.json
+ordres.csv
